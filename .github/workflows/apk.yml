@@ -48,7 +48,7 @@ jobs:
           add_library(game SHARED main.cpp ${GLUE}/android_native_app_glue.c)
           target_include_directories(game PRIVATE ${GLUE})
           target_link_options(game PRIVATE -u ANativeActivity_onCreate)
-          target_link_libraries(game android)
+          target_link_libraries(game android log)
           EOF
           cat > app/src/main/cpp/main.cpp <<'EOF'
           #include <android_native_app_glue.h>
